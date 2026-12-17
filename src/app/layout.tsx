@@ -57,6 +57,13 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: "/icon.svg",
+      verification: {
+    google: "nGa4mxN-f6sBNiZlz7JWPddDpEpNVu07iJVPb5jjUj0",
+    other: {
+      "naver-site-verification": "70ec00dc154af17501437f9e7545347710f95e8d",
+    },
+  },
+
   },
 };
 

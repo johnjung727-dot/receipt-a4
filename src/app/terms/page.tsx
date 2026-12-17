@@ -8,6 +8,23 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/terms",
   },
+  openGraph: {
+    type: "website",
+    locale: "ko_KR",
+    siteName: SITE_CONFIG.name,
+    url: `${SITE_CONFIG.url}/terms`,
+    title: `이용약관 및 면책 조항 | ${SITE_CONFIG.name}`,
+    description:
+      "영수증A4 이용 규칙과 세무·회계 최종 검수 책임에 관한 면책 조항을 안내합니다.",
+    images: ["/og-image.png"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `이용약관 및 면책 조항 | ${SITE_CONFIG.name}`,
+    description:
+      "영수증A4 이용 규칙과 세무·회계 최종 검수 책임에 관한 면책 조항을 안내합니다.",
+    images: ["/og-image.png"],
+  },
 };
 
 export default function TermsPage() {

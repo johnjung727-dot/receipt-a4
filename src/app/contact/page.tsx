@@ -10,6 +10,23 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/contact",
   },
+  openGraph: {
+    type: "website",
+    locale: "ko_KR",
+    siteName: SITE_CONFIG.name,
+    url: `${SITE_CONFIG.url}/contact`,
+    title: `문의하기 | ${SITE_CONFIG.name}`,
+    description:
+      "영수증A4 오류 제보, 기능 개선 제안, 광고 및 제휴 문의를 위한 운영자 연락처입니다.",
+    images: ["/og-image.png"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `문의하기 | ${SITE_CONFIG.name}`,
+    description:
+      "영수증A4 오류 제보, 기능 개선 제안, 광고 및 제휴 문의를 위한 운영자 연락처입니다.",
+    images: ["/og-image.png"],
+  },
 };
 
 export default function ContactPage() {

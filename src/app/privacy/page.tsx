@@ -9,6 +9,23 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/privacy",
   },
+  openGraph: {
+    type: "website",
+    locale: "ko_KR",
+    siteName: SITE_CONFIG.name,
+    url: `${SITE_CONFIG.url}/privacy`,
+    title: `개인정보처리방침 | ${SITE_CONFIG.name}`,
+    description:
+      "영수증A4의 100% 브라우저 로컬 처리 원칙, localStorage 임시저장 안내, Google AdSense 및 제3자 광고 쿠키 고지입니다.",
+    images: ["/og-image.png"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `개인정보처리방침 | ${SITE_CONFIG.name}`,
+    description:
+      "영수증A4의 100% 브라우저 로컬 처리 원칙, localStorage 임시저장 안내, Google AdSense 및 제3자 광고 쿠키 고지입니다.",
+    images: ["/og-image.png"],
+  },
 };
 
 export default function PrivacyPage() {

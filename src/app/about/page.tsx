@@ -10,6 +10,23 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/about",
   },
+  openGraph: {
+    type: "website",
+    locale: "ko_KR",
+    siteName: SITE_CONFIG.name,
+    url: `${SITE_CONFIG.url}/about`,
+    title: `서비스 소개 | ${SITE_CONFIG.name}`,
+    description:
+      "영수증A4가 만들어진 이유, 100% 브라우저 로컬 처리 방식, 그리고 누구나 무료로 사용할 수 있는 운영 원칙을 안내합니다.",
+    images: ["/og-image.png"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `서비스 소개 | ${SITE_CONFIG.name}`,
+    description:
+      "영수증A4가 만들어진 이유, 100% 브라우저 로컬 처리 방식, 그리고 누구나 무료로 사용할 수 있는 운영 원칙을 안내합니다.",
+    images: ["/og-image.png"],
+  },
 };
 
 export default function AboutPage() {
